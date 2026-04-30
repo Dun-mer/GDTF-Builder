@@ -1,0 +1,4411 @@
+{
+  "manufacturer": "Robe Lighting",
+  "fixtureName": "Robin LEDBeam 200",
+  "shortName": "RLB200",
+  "description": "LED moving head beam, RGBL kleurmix, virtueel kleurwiel, zoom, ScreenPix achtergrond-LEDs. Pan 450°, Tilt 228°.",
+  "beamType": "Wash",
+  "pixelCount": 0,
+  "weight": 0,
+  "width": 0,
+  "height": 0,
+  "depth": 0,
+  "panRange": 450,
+  "tiltRange": 228,
+  "luminousFlux": 4650,
+  "powerConsumption": 385,
+  "meshType": "moving_head",
+  "modes": [
+    {
+      "name": "Mode 1 - Compatible (22CH)",
+      "channels": [
+        {
+          "offset": 1,
+          "name": "Pan",
+          "gdtfAttribute": "Pan",
+          "resolution": "16bit",
+          "ranges": [
+            {
+              "from": 0,
+              "to": 255,
+              "name": "Pan 0-450°",
+              "type": "linear"
+            }
+          ]
+        },
+        {
+          "offset": 2,
+          "name": "Pan Fine",
+          "gdtfAttribute": "Pan",
+          "resolution": "fine",
+          "ranges": []
+        },
+        {
+          "offset": 3,
+          "name": "Tilt",
+          "gdtfAttribute": "Tilt",
+          "resolution": "16bit",
+          "ranges": [
+            {
+              "from": 0,
+              "to": 255,
+              "name": "Tilt 0-228°",
+              "type": "linear"
+            }
+          ]
+        },
+        {
+          "offset": 4,
+          "name": "Tilt Fine",
+          "gdtfAttribute": "Tilt",
+          "resolution": "fine",
+          "ranges": []
+        },
+        {
+          "offset": 5,
+          "name": "Pan/Tilt Speed",
+          "gdtfAttribute": "PositionMSpeed",
+          "resolution": "8bit",
+          "ranges": [
+            {
+              "from": 0,
+              "to": 0,
+              "name": "Standard mode",
+              "type": "discrete"
+            },
+            {
+              "from": 1,
+              "to": 1,
+              "name": "Max. Speed Mode",
+              "type": "discrete"
+            },
+            {
+              "from": 2,
+              "to": 255,
+              "name": "Speed max to min",
+              "type": "linear"
+            }
+          ]
+        },
+        {
+          "offset": 6,
+          "name": "Power/Special Functions",
+          "gdtfAttribute": "Control1",
+          "resolution": "8bit",
+          "ranges": [
+            {
+              "from": 0,
+              "to": 9,
+              "name": "Reserved",
+              "type": "discrete"
+            },
+            {
+              "from": 10,
+              "to": 14,
+              "name": "DMX input: Wired DMX",
+              "type": "discrete"
+            },
+            {
+              "from": 15,
+              "to": 19,
+              "name": "DMX input: Wireless DMX",
+              "type": "discrete"
+            },
+            {
+              "from": 20,
+              "to": 24,
+              "name": "Graphic display: On",
+              "type": "discrete"
+            },
+            {
+              "from": 25,
+              "to": 29,
+              "name": "Graphic display: Off",
+              "type": "discrete"
+            },
+            {
+              "from": 30,
+              "to": 34,
+              "name": "Colour mixing mode: RGBL",
+              "type": "discrete"
+            },
+            {
+              "from": 35,
+              "to": 39,
+              "name": "Colour mixing mode: CMY",
+              "type": "discrete"
+            },
+            {
+              "from": 40,
+              "to": 44,
+              "name": "Pan/Tilt mode: Speed",
+              "type": "discrete"
+            },
+            {
+              "from": 45,
+              "to": 49,
+              "name": "Pan/Tilt mode: Time",
+              "type": "discrete"
+            },
+            {
+              "from": 50,
+              "to": 54,
+              "name": "Blackout while pan/tilt moving",
+              "type": "discrete"
+            },
+            {
+              "from": 55,
+              "to": 59,
+              "name": "Disabled blackout while pan/tilt moving",
+              "type": "discrete"
+            },
+            {
+              "from": 60,
+              "to": 64,
+              "name": "Dimmer curve: Square law",
+              "type": "discrete"
+            },
+            {
+              "from": 65,
+              "to": 69,
+              "name": "Dimmer curve: Linear",
+              "type": "discrete"
+            },
+            {
+              "from": 70,
+              "to": 74,
+              "name": "Fans mode: Auto",
+              "type": "discrete"
+            },
+            {
+              "from": 75,
+              "to": 79,
+              "name": "Fans mode: High",
+              "type": "discrete"
+            },
+            {
+              "from": 80,
+              "to": 84,
+              "name": "White point: On",
+              "type": "discrete"
+            },
+            {
+              "from": 85,
+              "to": 89,
+              "name": "White point: Off",
+              "type": "discrete"
+            },
+            {
+              "from": 90,
+              "to": 93,
+              "name": "Reserved",
+              "type": "discrete"
+            },
+            {
+              "from": 94,
+              "to": 95,
+              "name": "ScreenPix: On",
+              "type": "discrete"
+            },
+            {
+              "from": 96,
+              "to": 97,
+              "name": "ScreenPix: Off",
+              "type": "discrete"
+            },
+            {
+              "from": 98,
+              "to": 99,
+              "name": "ScreenPix synchronization: On",
+              "type": "discrete"
+            },
+            {
+              "from": 100,
+              "to": 101,
+              "name": "ScreenPix synchronization: Off",
+              "type": "discrete"
+            },
+            {
+              "from": 102,
+              "to": 103,
+              "name": "High light output mode",
+              "type": "discrete"
+            },
+            {
+              "from": 104,
+              "to": 105,
+              "name": "CRI light output mode",
+              "type": "discrete"
+            },
+            {
+              "from": 106,
+              "to": 125,
+              "name": "Reserved",
+              "type": "discrete"
+            },
+            {
+              "from": 126,
+              "to": 127,
+              "name": "Parking position: On",
+              "type": "discrete"
+            },
+            {
+              "from": 128,
+              "to": 129,
+              "name": "Parking position: Off",
+              "type": "discrete"
+            },
+            {
+              "from": 130,
+              "to": 139,
+              "name": "Fixture reset (except pan/tilt)",
+              "type": "discrete"
+            },
+            {
+              "from": 140,
+              "to": 149,
+              "name": "Pan/Tilt reset",
+              "type": "discrete"
+            },
+            {
+              "from": 150,
+              "to": 159,
+              "name": "Zoom reset",
+              "type": "discrete"
+            },
+            {
+              "from": 160,
+              "to": 169,
+              "name": "Total fixture reset",
+              "type": "discrete"
+            },
+            {
+              "from": 170,
+              "to": 171,
+              "name": "Tungsten effect (750W) On",
+              "type": "discrete"
+            },
+            {
+              "from": 172,
+              "to": 173,
+              "name": "Tungsten effect (1000W) On",
+              "type": "discrete"
+            },
+            {
+              "from": 174,
+              "to": 175,
+              "name": "Tungsten effect (1200W) On",
+              "type": "discrete"
+            },
+            {
+              "from": 176,
+              "to": 177,
+              "name": "Tungsten effect (2000W) On",
+              "type": "discrete"
+            },
+            {
+              "from": 178,
+              "to": 179,
+              "name": "Tungsten effect (2500W) On",
+              "type": "discrete"
+            },
+            {
+              "from": 180,
+              "to": 181,
+              "name": "Tungsten effect Off",
+              "type": "discrete"
+            },
+            {
+              "from": 182,
+              "to": 182,
+              "name": "Green/Blue correction calibration",
+              "type": "discrete"
+            },
+            {
+              "from": 183,
+              "to": 183,
+              "name": "G/B correction 1800K/High Intensity",
+              "type": "discrete"
+            },
+            {
+              "from": 184,
+              "to": 184,
+              "name": "G/B correction 2700K/High Intensity",
+              "type": "discrete"
+            },
+            {
+              "from": 185,
+              "to": 185,
+              "name": "G/B correction 3200K/High Intensity",
+              "type": "discrete"
+            },
+            {
+              "from": 186,
+              "to": 186,
+              "name": "G/B correction 4200K/High Intensity",
+              "type": "discrete"
+            },
+            {
+              "from": 187,
+              "to": 187,
+              "name": "G/B correction 5600K/High Intensity",
+              "type": "discrete"
+            },
+            {
+              "from": 188,
+              "to": 188,
+              "name": "G/B correction 8000K/High Intensity",
+              "type": "discrete"
+            },
+            {
+              "from": 189,
+              "to": 189,
+              "name": "G/B correction 10000K/High Intensity",
+              "type": "discrete"
+            },
+            {
+              "from": 190,
+              "to": 190,
+              "name": "G/B correction 1800K/High CRI",
+              "type": "discrete"
+            },
+            {
+              "from": 191,
+              "to": 191,
+              "name": "G/B correction 2700K/High CRI",
+              "type": "discrete"
+            },
+            {
+              "from": 192,
+              "to": 192,
+              "name": "G/B correction 3200K/High CRI",
+              "type": "discrete"
+            },
+            {
+              "from": 193,
+              "to": 193,
+              "name": "G/B correction 4200K/High CRI",
+              "type": "discrete"
+            },
+            {
+              "from": 194,
+              "to": 194,
+              "name": "G/B correction 5600K/High CRI",
+              "type": "discrete"
+            },
+            {
+              "from": 195,
+              "to": 195,
+              "name": "G/B correction 8000K/High CRI",
+              "type": "discrete"
+            },
+            {
+              "from": 196,
+              "to": 196,
+              "name": "G/B correction 10000K/High CRI",
+              "type": "discrete"
+            },
+            {
+              "from": 197,
+              "to": 197,
+              "name": "Save Green/Blue correction",
+              "type": "discrete"
+            },
+            {
+              "from": 198,
+              "to": 237,
+              "name": "Reserved",
+              "type": "discrete"
+            },
+            {
+              "from": 238,
+              "to": 239,
+              "name": "RoboSpot enabled",
+              "type": "discrete"
+            },
+            {
+              "from": 240,
+              "to": 241,
+              "name": "RoboSpot disabled - except handle faders and pan/tilt",
+              "type": "discrete"
+            },
+            {
+              "from": 242,
+              "to": 243,
+              "name": "RoboSpot fully disabled",
+              "type": "discrete"
+            },
+            {
+              "from": 244,
+              "to": 244,
+              "name": "Disabled Quiet mode",
+              "type": "discrete"
+            },
+            {
+              "from": 245,
+              "to": 255,
+              "name": "Quiet mode - fan noise control",
+              "type": "linear"
+            }
+          ]
+        },
+        {
+          "offset": 7,
+          "name": "Virtual Colour Wheel",
+          "gdtfAttribute": "Color1",
+          "resolution": "8bit",
+          "ranges": [
+            {
+              "from": 0,
+              "to": 0,
+              "name": "No function",
+              "type": "discrete"
+            },
+            {
+              "from": 1,
+              "to": 2,
+              "name": "Filter 4 (Medium Bastard Amber)",
+              "type": "discrete"
+            },
+            {
+              "from": 3,
+              "to": 4,
+              "name": "Filter 25 (Sunset Red)",
+              "type": "discrete"
+            },
+            {
+              "from": 5,
+              "to": 6,
+              "name": "Filter 19 (Fire)",
+              "type": "discrete"
+            },
+            {
+              "from": 7,
+              "to": 8,
+              "name": "Filter 26 (Bright Red)",
+              "type": "discrete"
+            },
+            {
+              "from": 9,
+              "to": 10,
+              "name": "Filter 58 (Lavender)",
+              "type": "discrete"
+            },
+            {
+              "from": 11,
+              "to": 12,
+              "name": "Filter 68 (Sky Blue)",
+              "type": "discrete"
+            },
+            {
+              "from": 13,
+              "to": 14,
+              "name": "Filter 36 (Medium Pink)",
+              "type": "discrete"
+            },
+            {
+              "from": 15,
+              "to": 16,
+              "name": "Filter 89 (Moss Green)",
+              "type": "discrete"
+            },
+            {
+              "from": 17,
+              "to": 18,
+              "name": "Filter 88 (Lime Green)",
+              "type": "discrete"
+            },
+            {
+              "from": 19,
+              "to": 20,
+              "name": "Filter 90 (Dark Yellow Green)",
+              "type": "discrete"
+            },
+            {
+              "from": 21,
+              "to": 22,
+              "name": "Filter 49 (Medium Purple)",
+              "type": "discrete"
+            },
+            {
+              "from": 23,
+              "to": 24,
+              "name": "Filter 52 (Light Lavender)",
+              "type": "discrete"
+            },
+            {
+              "from": 25,
+              "to": 26,
+              "name": "Filter 102 (Light Amber)",
+              "type": "discrete"
+            },
+            {
+              "from": 27,
+              "to": 28,
+              "name": "Filter 103 (Straw)",
+              "type": "discrete"
+            },
+            {
+              "from": 29,
+              "to": 30,
+              "name": "Filter 140 (Summer Blue)",
+              "type": "discrete"
+            },
+            {
+              "from": 31,
+              "to": 32,
+              "name": "Filter 124 (Dark Green)",
+              "type": "discrete"
+            },
+            {
+              "from": 33,
+              "to": 34,
+              "name": "Filter 106 (Primary Red)",
+              "type": "discrete"
+            },
+            {
+              "from": 35,
+              "to": 36,
+              "name": "Filter 111 (Dark Pink)",
+              "type": "discrete"
+            },
+            {
+              "from": 37,
+              "to": 38,
+              "name": "Filter 115 (Peacock Blue)",
+              "type": "discrete"
+            },
+            {
+              "from": 39,
+              "to": 40,
+              "name": "Filter 126 (Mauve)",
+              "type": "discrete"
+            },
+            {
+              "from": 41,
+              "to": 42,
+              "name": "Filter 117 (Steel Blue)",
+              "type": "discrete"
+            },
+            {
+              "from": 43,
+              "to": 44,
+              "name": "Filter 118 (Light Blue)",
+              "type": "discrete"
+            },
+            {
+              "from": 45,
+              "to": 46,
+              "name": "Filter 122 (Fern Green)",
+              "type": "discrete"
+            },
+            {
+              "from": 47,
+              "to": 48,
+              "name": "Filter 182 (Light Red)",
+              "type": "discrete"
+            },
+            {
+              "from": 49,
+              "to": 50,
+              "name": "Filter 121 (Filter Green)",
+              "type": "discrete"
+            },
+            {
+              "from": 51,
+              "to": 52,
+              "name": "Filter 128 (Bright Pink)",
+              "type": "discrete"
+            },
+            {
+              "from": 53,
+              "to": 54,
+              "name": "Filter 131 (Marine Blue)",
+              "type": "discrete"
+            },
+            {
+              "from": 55,
+              "to": 56,
+              "name": "Filter 132 (Medium Blue)",
+              "type": "discrete"
+            },
+            {
+              "from": 57,
+              "to": 58,
+              "name": "Filter 134 (Golden Amber)",
+              "type": "discrete"
+            },
+            {
+              "from": 59,
+              "to": 60,
+              "name": "Filter 135 (Deep Golden Amber)",
+              "type": "discrete"
+            },
+            {
+              "from": 61,
+              "to": 62,
+              "name": "Filter 136 (Pale Lavender)",
+              "type": "discrete"
+            },
+            {
+              "from": 63,
+              "to": 64,
+              "name": "Filter 137 (Special Lavender)",
+              "type": "discrete"
+            },
+            {
+              "from": 65,
+              "to": 66,
+              "name": "Filter 138 (Pale Green)",
+              "type": "discrete"
+            },
+            {
+              "from": 67,
+              "to": 68,
+              "name": "Filter 798 (Chrysalis Pink)",
+              "type": "discrete"
+            },
+            {
+              "from": 69,
+              "to": 70,
+              "name": "Filter 141 (Bright Blue)",
+              "type": "discrete"
+            },
+            {
+              "from": 71,
+              "to": 72,
+              "name": "Filter 147 (Apricot)",
+              "type": "discrete"
+            },
+            {
+              "from": 73,
+              "to": 74,
+              "name": "Filter 148 (Bright Rose)",
+              "type": "discrete"
+            },
+            {
+              "from": 75,
+              "to": 76,
+              "name": "Filter 152 (Pale Gold)",
+              "type": "discrete"
+            },
+            {
+              "from": 77,
+              "to": 78,
+              "name": "Filter 154 (Pale Rose)",
+              "type": "discrete"
+            },
+            {
+              "from": 79,
+              "to": 80,
+              "name": "Filter 157 (Pink)",
+              "type": "discrete"
+            },
+            {
+              "from": 81,
+              "to": 82,
+              "name": "Filter 143 (Pale Navy Blue)",
+              "type": "discrete"
+            },
+            {
+              "from": 83,
+              "to": 84,
+              "name": "Filter 162 (Bastard Amber)",
+              "type": "discrete"
+            },
+            {
+              "from": 85,
+              "to": 86,
+              "name": "Filter 164 (Flame Red)",
+              "type": "discrete"
+            },
+            {
+              "from": 87,
+              "to": 88,
+              "name": "Filter 165 (Daylight Blue)",
+              "type": "discrete"
+            },
+            {
+              "from": 89,
+              "to": 90,
+              "name": "Filter 169 (Lilac Tint)",
+              "type": "discrete"
+            },
+            {
+              "from": 91,
+              "to": 92,
+              "name": "Filter 170 (Deep Lavender)",
+              "type": "discrete"
+            },
+            {
+              "from": 93,
+              "to": 94,
+              "name": "Filter 172 (Lagoon Blue)",
+              "type": "discrete"
+            },
+            {
+              "from": 95,
+              "to": 96,
+              "name": "Filter 194 (Surprise Pink)",
+              "type": "discrete"
+            },
+            {
+              "from": 97,
+              "to": 98,
+              "name": "Filter 180 (Dark Lavender)",
+              "type": "discrete"
+            },
+            {
+              "from": 99,
+              "to": 100,
+              "name": "Filter 181 (Congo Blue)",
+              "type": "discrete"
+            },
+            {
+              "from": 101,
+              "to": 102,
+              "name": "Filter 197 (Alice Blue)",
+              "type": "discrete"
+            },
+            {
+              "from": 103,
+              "to": 104,
+              "name": "Filter 201 (Full C.T. Blue)",
+              "type": "discrete"
+            },
+            {
+              "from": 105,
+              "to": 106,
+              "name": "Filter 202 (Half C.T. Blue)",
+              "type": "discrete"
+            },
+            {
+              "from": 107,
+              "to": 108,
+              "name": "Filter 203 (Quarter C.T. Blue)",
+              "type": "discrete"
+            },
+            {
+              "from": 109,
+              "to": 110,
+              "name": "Filter 204 (Full C.T. Orange)",
+              "type": "discrete"
+            },
+            {
+              "from": 111,
+              "to": 112,
+              "name": "Filter 219 (Fluorescent Green)",
+              "type": "discrete"
+            },
+            {
+              "from": 113,
+              "to": 114,
+              "name": "Filter 206 (Quarter C.T. Orange)",
+              "type": "discrete"
+            },
+            {
+              "from": 115,
+              "to": 116,
+              "name": "Filter 247 (Filter Minus Green)",
+              "type": "discrete"
+            },
+            {
+              "from": 117,
+              "to": 118,
+              "name": "Filter 248 (Half Minus Green)",
+              "type": "discrete"
+            },
+            {
+              "from": 119,
+              "to": 120,
+              "name": "Filter 281 (Three Quarter C.T. Blue)",
+              "type": "discrete"
+            },
+            {
+              "from": 121,
+              "to": 122,
+              "name": "Filter 285 (Three Quarter C.T. Orange)",
+              "type": "discrete"
+            },
+            {
+              "from": 123,
+              "to": 124,
+              "name": "Filter 352 (Glacier Blue)",
+              "type": "discrete"
+            },
+            {
+              "from": 125,
+              "to": 126,
+              "name": "Filter 353 (Lighter Blue)",
+              "type": "discrete"
+            },
+            {
+              "from": 127,
+              "to": 128,
+              "name": "Filter 507 (Madge)",
+              "type": "discrete"
+            },
+            {
+              "from": 129,
+              "to": 130,
+              "name": "Filter 778 (Millennium Gold)",
+              "type": "discrete"
+            },
+            {
+              "from": 131,
+              "to": 132,
+              "name": "Filter 793 (Vanity Fair)",
+              "type": "discrete"
+            },
+            {
+              "from": 133,
+              "to": 235,
+              "name": "Raw DMX",
+              "type": "linear"
+            },
+            {
+              "from": 236,
+              "to": 245,
+              "name": "Rainbow (with fade time)",
+              "type": "linear"
+            },
+            {
+              "from": 246,
+              "to": 255,
+              "name": "Rainbow (without fade time)",
+              "type": "linear"
+            }
+          ]
+        },
+        {
+          "offset": 8,
+          "name": "Red/Cyan",
+          "gdtfAttribute": "ColorAdd_R",
+          "resolution": "16bit",
+          "ranges": [
+            {
+              "from": 0,
+              "to": 255,
+              "name": "Red/Cyan 0-100%",
+              "type": "linear"
+            }
+          ]
+        },
+        {
+          "offset": 9,
+          "name": "Red/Cyan Fine",
+          "gdtfAttribute": "ColorAdd_R",
+          "resolution": "fine",
+          "ranges": []
+        },
+        {
+          "offset": 10,
+          "name": "Green/Magenta",
+          "gdtfAttribute": "ColorAdd_G",
+          "resolution": "16bit",
+          "ranges": [
+            {
+              "from": 0,
+              "to": 255,
+              "name": "Green/Magenta 0-100%",
+              "type": "linear"
+            }
+          ]
+        },
+        {
+          "offset": 11,
+          "name": "Green/Magenta Fine",
+          "gdtfAttribute": "ColorAdd_G",
+          "resolution": "fine",
+          "ranges": []
+        },
+        {
+          "offset": 12,
+          "name": "Blue/Yellow",
+          "gdtfAttribute": "ColorAdd_B",
+          "resolution": "16bit",
+          "ranges": [
+            {
+              "from": 0,
+              "to": 255,
+              "name": "Blue/Yellow 0-100%",
+              "type": "linear"
+            }
+          ]
+        },
+        {
+          "offset": 13,
+          "name": "Blue/Yellow Fine",
+          "gdtfAttribute": "ColorAdd_B",
+          "resolution": "fine",
+          "ranges": []
+        },
+        {
+          "offset": 14,
+          "name": "Lime",
+          "gdtfAttribute": "ColorAdd_GY",
+          "resolution": "16bit",
+          "ranges": [
+            {
+              "from": 0,
+              "to": 255,
+              "name": "Lime 0-100%",
+              "type": "linear"
+            }
+          ]
+        },
+        {
+          "offset": 15,
+          "name": "Lime Fine",
+          "gdtfAttribute": "ColorAdd_GY",
+          "resolution": "fine",
+          "ranges": []
+        },
+        {
+          "offset": 16,
+          "name": "CTC",
+          "gdtfAttribute": "CTC",
+          "resolution": "8bit",
+          "ranges": [
+            {
+              "from": 0,
+              "to": 0,
+              "name": "10000K",
+              "type": "discrete"
+            },
+            {
+              "from": 1,
+              "to": 39,
+              "name": "9950K-8050K",
+              "type": "linear"
+            },
+            {
+              "from": 40,
+              "to": 40,
+              "name": "8000K",
+              "type": "discrete"
+            },
+            {
+              "from": 41,
+              "to": 99,
+              "name": "7960K-5640K",
+              "type": "linear"
+            },
+            {
+              "from": 100,
+              "to": 100,
+              "name": "5600K",
+              "type": "discrete"
+            },
+            {
+              "from": 101,
+              "to": 149,
+              "name": "5572K-4228K",
+              "type": "linear"
+            },
+            {
+              "from": 150,
+              "to": 150,
+              "name": "4200K",
+              "type": "discrete"
+            },
+            {
+              "from": 151,
+              "to": 189,
+              "name": "4175K-3225K",
+              "type": "linear"
+            },
+            {
+              "from": 190,
+              "to": 190,
+              "name": "3200K",
+              "type": "discrete"
+            },
+            {
+              "from": 191,
+              "to": 209,
+              "name": "3175K-2725K",
+              "type": "linear"
+            },
+            {
+              "from": 210,
+              "to": 210,
+              "name": "2700K",
+              "type": "discrete"
+            },
+            {
+              "from": 211,
+              "to": 254,
+              "name": "2680K-1820K",
+              "type": "linear"
+            },
+            {
+              "from": 255,
+              "to": 255,
+              "name": "1800K",
+              "type": "discrete"
+            }
+          ]
+        },
+        {
+          "offset": 17,
+          "name": "Colour Mix Control",
+          "gdtfAttribute": "ColorMixMode",
+          "resolution": "8bit",
+          "ranges": [
+            {
+              "from": 0,
+              "to": 9,
+              "name": "Virtual priority over Colour Mix",
+              "type": "discrete"
+            },
+            {
+              "from": 10,
+              "to": 19,
+              "name": "Maximum mode",
+              "type": "discrete"
+            },
+            {
+              "from": 20,
+              "to": 29,
+              "name": "Minimum mode",
+              "type": "discrete"
+            },
+            {
+              "from": 30,
+              "to": 39,
+              "name": "Multiply mode",
+              "type": "discrete"
+            },
+            {
+              "from": 40,
+              "to": 49,
+              "name": "Addition mode",
+              "type": "discrete"
+            },
+            {
+              "from": 50,
+              "to": 59,
+              "name": "Subtraction mode",
+              "type": "discrete"
+            },
+            {
+              "from": 60,
+              "to": 69,
+              "name": "Inverted Subtraction mode",
+              "type": "discrete"
+            },
+            {
+              "from": 70,
+              "to": 79,
+              "name": "White Point Off",
+              "type": "discrete"
+            },
+            {
+              "from": 80,
+              "to": 128,
+              "name": "Reserved",
+              "type": "discrete"
+            },
+            {
+              "from": 129,
+              "to": 129,
+              "name": "Virtual colours",
+              "type": "discrete"
+            },
+            {
+              "from": 130,
+              "to": 254,
+              "name": "Crossfade Virtual/Colour mix",
+              "type": "linear"
+            },
+            {
+              "from": 255,
+              "to": 255,
+              "name": "Colour channels priority",
+              "type": "discrete"
+            }
+          ]
+        },
+        {
+          "offset": 18,
+          "name": "Zoom",
+          "gdtfAttribute": "Zoom",
+          "resolution": "16bit",
+          "ranges": [
+            {
+              "from": 0,
+              "to": 255,
+              "name": "Zoom max to min angle",
+              "type": "linear"
+            }
+          ]
+        },
+        {
+          "offset": 19,
+          "name": "Zoom Fine",
+          "gdtfAttribute": "Zoom",
+          "resolution": "fine",
+          "ranges": []
+        },
+        {
+          "offset": 20,
+          "name": "Shutter/Strobe",
+          "gdtfAttribute": "Shutter1",
+          "resolution": "8bit",
+          "ranges": [
+            {
+              "from": 0,
+              "to": 31,
+              "name": "Closed",
+              "type": "discrete"
+            },
+            {
+              "from": 32,
+              "to": 63,
+              "name": "Open",
+              "type": "discrete"
+            },
+            {
+              "from": 64,
+              "to": 95,
+              "name": "Strobe",
+              "type": "speed"
+            },
+            {
+              "from": 96,
+              "to": 127,
+              "name": "Open",
+              "type": "discrete"
+            },
+            {
+              "from": 128,
+              "to": 143,
+              "name": "Pulse Open",
+              "type": "speed"
+            },
+            {
+              "from": 144,
+              "to": 159,
+              "name": "Pulse Close",
+              "type": "speed"
+            },
+            {
+              "from": 160,
+              "to": 191,
+              "name": "Open",
+              "type": "discrete"
+            },
+            {
+              "from": 192,
+              "to": 223,
+              "name": "Random Strobe",
+              "type": "speed"
+            },
+            {
+              "from": 224,
+              "to": 255,
+              "name": "Open",
+              "type": "discrete"
+            }
+          ]
+        },
+        {
+          "offset": 21,
+          "name": "Dimmer",
+          "gdtfAttribute": "Dimmer",
+          "resolution": "16bit",
+          "ranges": [
+            {
+              "from": 0,
+              "to": 255,
+              "name": "Dimmer 0-100%",
+              "type": "linear"
+            }
+          ]
+        },
+        {
+          "offset": 22,
+          "name": "Dimmer Fine",
+          "gdtfAttribute": "Dimmer",
+          "resolution": "fine",
+          "ranges": []
+        }
+      ]
+    },
+    {
+      "name": "Mode 2 - Full (25CH)",
+      "channels": [
+        {
+          "offset": 1,
+          "name": "Pan",
+          "gdtfAttribute": "Pan",
+          "resolution": "16bit",
+          "ranges": [
+            {
+              "from": 0,
+              "to": 255,
+              "name": "Pan 0-450°",
+              "type": "linear"
+            }
+          ]
+        },
+        {
+          "offset": 2,
+          "name": "Pan Fine",
+          "gdtfAttribute": "Pan",
+          "resolution": "fine",
+          "ranges": []
+        },
+        {
+          "offset": 3,
+          "name": "Tilt",
+          "gdtfAttribute": "Tilt",
+          "resolution": "16bit",
+          "ranges": [
+            {
+              "from": 0,
+              "to": 255,
+              "name": "Tilt 0-228°",
+              "type": "linear"
+            }
+          ]
+        },
+        {
+          "offset": 4,
+          "name": "Tilt Fine",
+          "gdtfAttribute": "Tilt",
+          "resolution": "fine",
+          "ranges": []
+        },
+        {
+          "offset": 5,
+          "name": "Pan/Tilt Speed",
+          "gdtfAttribute": "PositionMSpeed",
+          "resolution": "8bit",
+          "ranges": [
+            {
+              "from": 0,
+              "to": 0,
+              "name": "Standard mode",
+              "type": "discrete"
+            },
+            {
+              "from": 1,
+              "to": 1,
+              "name": "Max. Speed Mode",
+              "type": "discrete"
+            },
+            {
+              "from": 2,
+              "to": 255,
+              "name": "Speed max to min",
+              "type": "linear"
+            }
+          ]
+        },
+        {
+          "offset": 6,
+          "name": "Power/Special Functions",
+          "gdtfAttribute": "Control1",
+          "resolution": "8bit",
+          "ranges": [
+            {
+              "from": 0,
+              "to": 9,
+              "name": "Reserved",
+              "type": "discrete"
+            },
+            {
+              "from": 10,
+              "to": 14,
+              "name": "DMX input: Wired DMX",
+              "type": "discrete"
+            },
+            {
+              "from": 15,
+              "to": 19,
+              "name": "DMX input: Wireless DMX",
+              "type": "discrete"
+            },
+            {
+              "from": 20,
+              "to": 24,
+              "name": "Graphic display: On",
+              "type": "discrete"
+            },
+            {
+              "from": 25,
+              "to": 29,
+              "name": "Graphic display: Off",
+              "type": "discrete"
+            },
+            {
+              "from": 30,
+              "to": 34,
+              "name": "Colour mixing mode: RGBL",
+              "type": "discrete"
+            },
+            {
+              "from": 35,
+              "to": 39,
+              "name": "Colour mixing mode: CMY",
+              "type": "discrete"
+            },
+            {
+              "from": 40,
+              "to": 44,
+              "name": "Pan/Tilt mode: Speed",
+              "type": "discrete"
+            },
+            {
+              "from": 45,
+              "to": 49,
+              "name": "Pan/Tilt mode: Time",
+              "type": "discrete"
+            },
+            {
+              "from": 50,
+              "to": 54,
+              "name": "Blackout while pan/tilt moving",
+              "type": "discrete"
+            },
+            {
+              "from": 55,
+              "to": 59,
+              "name": "Disabled blackout while pan/tilt moving",
+              "type": "discrete"
+            },
+            {
+              "from": 60,
+              "to": 64,
+              "name": "Dimmer curve: Square law",
+              "type": "discrete"
+            },
+            {
+              "from": 65,
+              "to": 69,
+              "name": "Dimmer curve: Linear",
+              "type": "discrete"
+            },
+            {
+              "from": 70,
+              "to": 74,
+              "name": "Fans mode: Auto",
+              "type": "discrete"
+            },
+            {
+              "from": 75,
+              "to": 79,
+              "name": "Fans mode: High",
+              "type": "discrete"
+            },
+            {
+              "from": 80,
+              "to": 84,
+              "name": "White point: On",
+              "type": "discrete"
+            },
+            {
+              "from": 85,
+              "to": 89,
+              "name": "White point: Off",
+              "type": "discrete"
+            },
+            {
+              "from": 90,
+              "to": 93,
+              "name": "Reserved",
+              "type": "discrete"
+            },
+            {
+              "from": 94,
+              "to": 95,
+              "name": "ScreenPix: On",
+              "type": "discrete"
+            },
+            {
+              "from": 96,
+              "to": 97,
+              "name": "ScreenPix: Off",
+              "type": "discrete"
+            },
+            {
+              "from": 98,
+              "to": 99,
+              "name": "ScreenPix synchronization: On",
+              "type": "discrete"
+            },
+            {
+              "from": 100,
+              "to": 101,
+              "name": "ScreenPix synchronization: Off",
+              "type": "discrete"
+            },
+            {
+              "from": 102,
+              "to": 103,
+              "name": "High light output mode",
+              "type": "discrete"
+            },
+            {
+              "from": 104,
+              "to": 105,
+              "name": "CRI light output mode",
+              "type": "discrete"
+            },
+            {
+              "from": 106,
+              "to": 125,
+              "name": "Reserved",
+              "type": "discrete"
+            },
+            {
+              "from": 126,
+              "to": 127,
+              "name": "Parking position: On",
+              "type": "discrete"
+            },
+            {
+              "from": 128,
+              "to": 129,
+              "name": "Parking position: Off",
+              "type": "discrete"
+            },
+            {
+              "from": 130,
+              "to": 139,
+              "name": "Fixture reset (except pan/tilt)",
+              "type": "discrete"
+            },
+            {
+              "from": 140,
+              "to": 149,
+              "name": "Pan/Tilt reset",
+              "type": "discrete"
+            },
+            {
+              "from": 150,
+              "to": 159,
+              "name": "Zoom reset",
+              "type": "discrete"
+            },
+            {
+              "from": 160,
+              "to": 169,
+              "name": "Total fixture reset",
+              "type": "discrete"
+            },
+            {
+              "from": 170,
+              "to": 171,
+              "name": "Tungsten effect (750W) On",
+              "type": "discrete"
+            },
+            {
+              "from": 172,
+              "to": 173,
+              "name": "Tungsten effect (1000W) On",
+              "type": "discrete"
+            },
+            {
+              "from": 174,
+              "to": 175,
+              "name": "Tungsten effect (1200W) On",
+              "type": "discrete"
+            },
+            {
+              "from": 176,
+              "to": 177,
+              "name": "Tungsten effect (2000W) On",
+              "type": "discrete"
+            },
+            {
+              "from": 178,
+              "to": 179,
+              "name": "Tungsten effect (2500W) On",
+              "type": "discrete"
+            },
+            {
+              "from": 180,
+              "to": 181,
+              "name": "Tungsten effect Off",
+              "type": "discrete"
+            },
+            {
+              "from": 182,
+              "to": 182,
+              "name": "Green/Blue correction calibration",
+              "type": "discrete"
+            },
+            {
+              "from": 183,
+              "to": 183,
+              "name": "G/B correction 1800K/High Intensity",
+              "type": "discrete"
+            },
+            {
+              "from": 184,
+              "to": 184,
+              "name": "G/B correction 2700K/High Intensity",
+              "type": "discrete"
+            },
+            {
+              "from": 185,
+              "to": 185,
+              "name": "G/B correction 3200K/High Intensity",
+              "type": "discrete"
+            },
+            {
+              "from": 186,
+              "to": 186,
+              "name": "G/B correction 4200K/High Intensity",
+              "type": "discrete"
+            },
+            {
+              "from": 187,
+              "to": 187,
+              "name": "G/B correction 5600K/High Intensity",
+              "type": "discrete"
+            },
+            {
+              "from": 188,
+              "to": 188,
+              "name": "G/B correction 8000K/High Intensity",
+              "type": "discrete"
+            },
+            {
+              "from": 189,
+              "to": 189,
+              "name": "G/B correction 10000K/High Intensity",
+              "type": "discrete"
+            },
+            {
+              "from": 190,
+              "to": 190,
+              "name": "G/B correction 1800K/High CRI",
+              "type": "discrete"
+            },
+            {
+              "from": 191,
+              "to": 191,
+              "name": "G/B correction 2700K/High CRI",
+              "type": "discrete"
+            },
+            {
+              "from": 192,
+              "to": 192,
+              "name": "G/B correction 3200K/High CRI",
+              "type": "discrete"
+            },
+            {
+              "from": 193,
+              "to": 193,
+              "name": "G/B correction 4200K/High CRI",
+              "type": "discrete"
+            },
+            {
+              "from": 194,
+              "to": 194,
+              "name": "G/B correction 5600K/High CRI",
+              "type": "discrete"
+            },
+            {
+              "from": 195,
+              "to": 195,
+              "name": "G/B correction 8000K/High CRI",
+              "type": "discrete"
+            },
+            {
+              "from": 196,
+              "to": 196,
+              "name": "G/B correction 10000K/High CRI",
+              "type": "discrete"
+            },
+            {
+              "from": 197,
+              "to": 197,
+              "name": "Save Green/Blue correction",
+              "type": "discrete"
+            },
+            {
+              "from": 198,
+              "to": 237,
+              "name": "Reserved",
+              "type": "discrete"
+            },
+            {
+              "from": 238,
+              "to": 239,
+              "name": "RoboSpot enabled",
+              "type": "discrete"
+            },
+            {
+              "from": 240,
+              "to": 241,
+              "name": "RoboSpot disabled - except handle faders and pan/tilt",
+              "type": "discrete"
+            },
+            {
+              "from": 242,
+              "to": 243,
+              "name": "RoboSpot fully disabled",
+              "type": "discrete"
+            },
+            {
+              "from": 244,
+              "to": 244,
+              "name": "Disabled Quiet mode",
+              "type": "discrete"
+            },
+            {
+              "from": 245,
+              "to": 255,
+              "name": "Quiet mode - fan noise control",
+              "type": "linear"
+            }
+          ]
+        },
+        {
+          "offset": 7,
+          "name": "Virtual Colour Wheel",
+          "gdtfAttribute": "Color1",
+          "resolution": "8bit",
+          "ranges": [
+            {
+              "from": 0,
+              "to": 0,
+              "name": "No function",
+              "type": "discrete"
+            },
+            {
+              "from": 1,
+              "to": 2,
+              "name": "Filter 4 (Medium Bastard Amber)",
+              "type": "discrete"
+            },
+            {
+              "from": 3,
+              "to": 4,
+              "name": "Filter 25 (Sunset Red)",
+              "type": "discrete"
+            },
+            {
+              "from": 5,
+              "to": 6,
+              "name": "Filter 19 (Fire)",
+              "type": "discrete"
+            },
+            {
+              "from": 7,
+              "to": 8,
+              "name": "Filter 26 (Bright Red)",
+              "type": "discrete"
+            },
+            {
+              "from": 9,
+              "to": 10,
+              "name": "Filter 58 (Lavender)",
+              "type": "discrete"
+            },
+            {
+              "from": 11,
+              "to": 12,
+              "name": "Filter 68 (Sky Blue)",
+              "type": "discrete"
+            },
+            {
+              "from": 13,
+              "to": 14,
+              "name": "Filter 36 (Medium Pink)",
+              "type": "discrete"
+            },
+            {
+              "from": 15,
+              "to": 16,
+              "name": "Filter 89 (Moss Green)",
+              "type": "discrete"
+            },
+            {
+              "from": 17,
+              "to": 18,
+              "name": "Filter 88 (Lime Green)",
+              "type": "discrete"
+            },
+            {
+              "from": 19,
+              "to": 20,
+              "name": "Filter 90 (Dark Yellow Green)",
+              "type": "discrete"
+            },
+            {
+              "from": 21,
+              "to": 22,
+              "name": "Filter 49 (Medium Purple)",
+              "type": "discrete"
+            },
+            {
+              "from": 23,
+              "to": 24,
+              "name": "Filter 52 (Light Lavender)",
+              "type": "discrete"
+            },
+            {
+              "from": 25,
+              "to": 26,
+              "name": "Filter 102 (Light Amber)",
+              "type": "discrete"
+            },
+            {
+              "from": 27,
+              "to": 28,
+              "name": "Filter 103 (Straw)",
+              "type": "discrete"
+            },
+            {
+              "from": 29,
+              "to": 30,
+              "name": "Filter 140 (Summer Blue)",
+              "type": "discrete"
+            },
+            {
+              "from": 31,
+              "to": 32,
+              "name": "Filter 124 (Dark Green)",
+              "type": "discrete"
+            },
+            {
+              "from": 33,
+              "to": 34,
+              "name": "Filter 106 (Primary Red)",
+              "type": "discrete"
+            },
+            {
+              "from": 35,
+              "to": 36,
+              "name": "Filter 111 (Dark Pink)",
+              "type": "discrete"
+            },
+            {
+              "from": 37,
+              "to": 38,
+              "name": "Filter 115 (Peacock Blue)",
+              "type": "discrete"
+            },
+            {
+              "from": 39,
+              "to": 40,
+              "name": "Filter 126 (Mauve)",
+              "type": "discrete"
+            },
+            {
+              "from": 41,
+              "to": 42,
+              "name": "Filter 117 (Steel Blue)",
+              "type": "discrete"
+            },
+            {
+              "from": 43,
+              "to": 44,
+              "name": "Filter 118 (Light Blue)",
+              "type": "discrete"
+            },
+            {
+              "from": 45,
+              "to": 46,
+              "name": "Filter 122 (Fern Green)",
+              "type": "discrete"
+            },
+            {
+              "from": 47,
+              "to": 48,
+              "name": "Filter 182 (Light Red)",
+              "type": "discrete"
+            },
+            {
+              "from": 49,
+              "to": 50,
+              "name": "Filter 121 (Filter Green)",
+              "type": "discrete"
+            },
+            {
+              "from": 51,
+              "to": 52,
+              "name": "Filter 128 (Bright Pink)",
+              "type": "discrete"
+            },
+            {
+              "from": 53,
+              "to": 54,
+              "name": "Filter 131 (Marine Blue)",
+              "type": "discrete"
+            },
+            {
+              "from": 55,
+              "to": 56,
+              "name": "Filter 132 (Medium Blue)",
+              "type": "discrete"
+            },
+            {
+              "from": 57,
+              "to": 58,
+              "name": "Filter 134 (Golden Amber)",
+              "type": "discrete"
+            },
+            {
+              "from": 59,
+              "to": 60,
+              "name": "Filter 135 (Deep Golden Amber)",
+              "type": "discrete"
+            },
+            {
+              "from": 61,
+              "to": 62,
+              "name": "Filter 136 (Pale Lavender)",
+              "type": "discrete"
+            },
+            {
+              "from": 63,
+              "to": 64,
+              "name": "Filter 137 (Special Lavender)",
+              "type": "discrete"
+            },
+            {
+              "from": 65,
+              "to": 66,
+              "name": "Filter 138 (Pale Green)",
+              "type": "discrete"
+            },
+            {
+              "from": 67,
+              "to": 68,
+              "name": "Filter 798 (Chrysalis Pink)",
+              "type": "discrete"
+            },
+            {
+              "from": 69,
+              "to": 70,
+              "name": "Filter 141 (Bright Blue)",
+              "type": "discrete"
+            },
+            {
+              "from": 71,
+              "to": 72,
+              "name": "Filter 147 (Apricot)",
+              "type": "discrete"
+            },
+            {
+              "from": 73,
+              "to": 74,
+              "name": "Filter 148 (Bright Rose)",
+              "type": "discrete"
+            },
+            {
+              "from": 75,
+              "to": 76,
+              "name": "Filter 152 (Pale Gold)",
+              "type": "discrete"
+            },
+            {
+              "from": 77,
+              "to": 78,
+              "name": "Filter 154 (Pale Rose)",
+              "type": "discrete"
+            },
+            {
+              "from": 79,
+              "to": 80,
+              "name": "Filter 157 (Pink)",
+              "type": "discrete"
+            },
+            {
+              "from": 81,
+              "to": 82,
+              "name": "Filter 143 (Pale Navy Blue)",
+              "type": "discrete"
+            },
+            {
+              "from": 83,
+              "to": 84,
+              "name": "Filter 162 (Bastard Amber)",
+              "type": "discrete"
+            },
+            {
+              "from": 85,
+              "to": 86,
+              "name": "Filter 164 (Flame Red)",
+              "type": "discrete"
+            },
+            {
+              "from": 87,
+              "to": 88,
+              "name": "Filter 165 (Daylight Blue)",
+              "type": "discrete"
+            },
+            {
+              "from": 89,
+              "to": 90,
+              "name": "Filter 169 (Lilac Tint)",
+              "type": "discrete"
+            },
+            {
+              "from": 91,
+              "to": 92,
+              "name": "Filter 170 (Deep Lavender)",
+              "type": "discrete"
+            },
+            {
+              "from": 93,
+              "to": 94,
+              "name": "Filter 172 (Lagoon Blue)",
+              "type": "discrete"
+            },
+            {
+              "from": 95,
+              "to": 96,
+              "name": "Filter 194 (Surprise Pink)",
+              "type": "discrete"
+            },
+            {
+              "from": 97,
+              "to": 98,
+              "name": "Filter 180 (Dark Lavender)",
+              "type": "discrete"
+            },
+            {
+              "from": 99,
+              "to": 100,
+              "name": "Filter 181 (Congo Blue)",
+              "type": "discrete"
+            },
+            {
+              "from": 101,
+              "to": 102,
+              "name": "Filter 197 (Alice Blue)",
+              "type": "discrete"
+            },
+            {
+              "from": 103,
+              "to": 104,
+              "name": "Filter 201 (Full C.T. Blue)",
+              "type": "discrete"
+            },
+            {
+              "from": 105,
+              "to": 106,
+              "name": "Filter 202 (Half C.T. Blue)",
+              "type": "discrete"
+            },
+            {
+              "from": 107,
+              "to": 108,
+              "name": "Filter 203 (Quarter C.T. Blue)",
+              "type": "discrete"
+            },
+            {
+              "from": 109,
+              "to": 110,
+              "name": "Filter 204 (Full C.T. Orange)",
+              "type": "discrete"
+            },
+            {
+              "from": 111,
+              "to": 112,
+              "name": "Filter 219 (Fluorescent Green)",
+              "type": "discrete"
+            },
+            {
+              "from": 113,
+              "to": 114,
+              "name": "Filter 206 (Quarter C.T. Orange)",
+              "type": "discrete"
+            },
+            {
+              "from": 115,
+              "to": 116,
+              "name": "Filter 247 (Filter Minus Green)",
+              "type": "discrete"
+            },
+            {
+              "from": 117,
+              "to": 118,
+              "name": "Filter 248 (Half Minus Green)",
+              "type": "discrete"
+            },
+            {
+              "from": 119,
+              "to": 120,
+              "name": "Filter 281 (Three Quarter C.T. Blue)",
+              "type": "discrete"
+            },
+            {
+              "from": 121,
+              "to": 122,
+              "name": "Filter 285 (Three Quarter C.T. Orange)",
+              "type": "discrete"
+            },
+            {
+              "from": 123,
+              "to": 124,
+              "name": "Filter 352 (Glacier Blue)",
+              "type": "discrete"
+            },
+            {
+              "from": 125,
+              "to": 126,
+              "name": "Filter 353 (Lighter Blue)",
+              "type": "discrete"
+            },
+            {
+              "from": 127,
+              "to": 128,
+              "name": "Filter 507 (Madge)",
+              "type": "discrete"
+            },
+            {
+              "from": 129,
+              "to": 130,
+              "name": "Filter 778 (Millennium Gold)",
+              "type": "discrete"
+            },
+            {
+              "from": 131,
+              "to": 132,
+              "name": "Filter 793 (Vanity Fair)",
+              "type": "discrete"
+            },
+            {
+              "from": 133,
+              "to": 235,
+              "name": "Raw DMX",
+              "type": "linear"
+            },
+            {
+              "from": 236,
+              "to": 245,
+              "name": "Rainbow (with fade time)",
+              "type": "linear"
+            },
+            {
+              "from": 246,
+              "to": 255,
+              "name": "Rainbow (without fade time)",
+              "type": "linear"
+            }
+          ]
+        },
+        {
+          "offset": 8,
+          "name": "CTC",
+          "gdtfAttribute": "CTC",
+          "resolution": "8bit",
+          "ranges": [
+            {
+              "from": 0,
+              "to": 0,
+              "name": "10000K",
+              "type": "discrete"
+            },
+            {
+              "from": 1,
+              "to": 39,
+              "name": "9950K-8050K",
+              "type": "linear"
+            },
+            {
+              "from": 40,
+              "to": 40,
+              "name": "8000K",
+              "type": "discrete"
+            },
+            {
+              "from": 41,
+              "to": 99,
+              "name": "7960K-5640K",
+              "type": "linear"
+            },
+            {
+              "from": 100,
+              "to": 100,
+              "name": "5600K",
+              "type": "discrete"
+            },
+            {
+              "from": 101,
+              "to": 149,
+              "name": "5572K-4228K",
+              "type": "linear"
+            },
+            {
+              "from": 150,
+              "to": 150,
+              "name": "4200K",
+              "type": "discrete"
+            },
+            {
+              "from": 151,
+              "to": 189,
+              "name": "4175K-3225K",
+              "type": "linear"
+            },
+            {
+              "from": 190,
+              "to": 190,
+              "name": "3200K",
+              "type": "discrete"
+            },
+            {
+              "from": 191,
+              "to": 209,
+              "name": "3175K-2725K",
+              "type": "linear"
+            },
+            {
+              "from": 210,
+              "to": 210,
+              "name": "2700K",
+              "type": "discrete"
+            },
+            {
+              "from": 211,
+              "to": 254,
+              "name": "2680K-1820K",
+              "type": "linear"
+            },
+            {
+              "from": 255,
+              "to": 255,
+              "name": "1800K",
+              "type": "discrete"
+            }
+          ]
+        },
+        {
+          "offset": 9,
+          "name": "Colour Mix Control",
+          "gdtfAttribute": "ColorMixMode",
+          "resolution": "8bit",
+          "ranges": [
+            {
+              "from": 0,
+              "to": 9,
+              "name": "Virtual priority over Colour Mix",
+              "type": "discrete"
+            },
+            {
+              "from": 10,
+              "to": 19,
+              "name": "Maximum mode",
+              "type": "discrete"
+            },
+            {
+              "from": 20,
+              "to": 29,
+              "name": "Minimum mode",
+              "type": "discrete"
+            },
+            {
+              "from": 30,
+              "to": 39,
+              "name": "Multiply mode",
+              "type": "discrete"
+            },
+            {
+              "from": 40,
+              "to": 49,
+              "name": "Addition mode",
+              "type": "discrete"
+            },
+            {
+              "from": 50,
+              "to": 59,
+              "name": "Subtraction mode",
+              "type": "discrete"
+            },
+            {
+              "from": 60,
+              "to": 69,
+              "name": "Inverted Subtraction mode",
+              "type": "discrete"
+            },
+            {
+              "from": 70,
+              "to": 79,
+              "name": "White Point Off",
+              "type": "discrete"
+            },
+            {
+              "from": 80,
+              "to": 128,
+              "name": "Reserved",
+              "type": "discrete"
+            },
+            {
+              "from": 129,
+              "to": 129,
+              "name": "Virtual colours",
+              "type": "discrete"
+            },
+            {
+              "from": 130,
+              "to": 254,
+              "name": "Crossfade Virtual/Colour mix",
+              "type": "linear"
+            },
+            {
+              "from": 255,
+              "to": 255,
+              "name": "Colour channels priority",
+              "type": "discrete"
+            }
+          ]
+        },
+        {
+          "offset": 10,
+          "name": "Zoom",
+          "gdtfAttribute": "Zoom",
+          "resolution": "16bit",
+          "ranges": [
+            {
+              "from": 0,
+              "to": 255,
+              "name": "Zoom max to min angle",
+              "type": "linear"
+            }
+          ]
+        },
+        {
+          "offset": 11,
+          "name": "Zoom Fine",
+          "gdtfAttribute": "Zoom",
+          "resolution": "fine",
+          "ranges": []
+        },
+        {
+          "offset": 12,
+          "name": "Shutter/Strobe",
+          "gdtfAttribute": "Shutter1",
+          "resolution": "8bit",
+          "ranges": [
+            {
+              "from": 0,
+              "to": 31,
+              "name": "Closed",
+              "type": "discrete"
+            },
+            {
+              "from": 32,
+              "to": 63,
+              "name": "Open",
+              "type": "discrete"
+            },
+            {
+              "from": 64,
+              "to": 95,
+              "name": "Strobe",
+              "type": "speed"
+            },
+            {
+              "from": 96,
+              "to": 127,
+              "name": "Open",
+              "type": "discrete"
+            },
+            {
+              "from": 128,
+              "to": 143,
+              "name": "Pulse Open",
+              "type": "speed"
+            },
+            {
+              "from": 144,
+              "to": 159,
+              "name": "Pulse Close",
+              "type": "speed"
+            },
+            {
+              "from": 160,
+              "to": 191,
+              "name": "Open",
+              "type": "discrete"
+            },
+            {
+              "from": 192,
+              "to": 223,
+              "name": "Random Strobe",
+              "type": "speed"
+            },
+            {
+              "from": 224,
+              "to": 255,
+              "name": "Open",
+              "type": "discrete"
+            }
+          ]
+        },
+        {
+          "offset": 13,
+          "name": "Dimmer",
+          "gdtfAttribute": "Dimmer",
+          "resolution": "16bit",
+          "ranges": [
+            {
+              "from": 0,
+              "to": 255,
+              "name": "Dimmer 0-100%",
+              "type": "linear"
+            }
+          ]
+        },
+        {
+          "offset": 14,
+          "name": "Dimmer Fine",
+          "gdtfAttribute": "Dimmer",
+          "resolution": "fine",
+          "ranges": []
+        },
+        {
+          "offset": 15,
+          "name": "Red/Cyan",
+          "gdtfAttribute": "ColorAdd_R",
+          "resolution": "16bit",
+          "ranges": [
+            {
+              "from": 0,
+              "to": 255,
+              "name": "Red/Cyan 0-100%",
+              "type": "linear"
+            }
+          ]
+        },
+        {
+          "offset": 16,
+          "name": "Red/Cyan Fine",
+          "gdtfAttribute": "ColorAdd_R",
+          "resolution": "fine",
+          "ranges": []
+        },
+        {
+          "offset": 17,
+          "name": "Green/Magenta",
+          "gdtfAttribute": "ColorAdd_G",
+          "resolution": "16bit",
+          "ranges": [
+            {
+              "from": 0,
+              "to": 255,
+              "name": "Green/Magenta 0-100%",
+              "type": "linear"
+            }
+          ]
+        },
+        {
+          "offset": 18,
+          "name": "Green/Magenta Fine",
+          "gdtfAttribute": "ColorAdd_G",
+          "resolution": "fine",
+          "ranges": []
+        },
+        {
+          "offset": 19,
+          "name": "Blue/Yellow",
+          "gdtfAttribute": "ColorAdd_B",
+          "resolution": "16bit",
+          "ranges": [
+            {
+              "from": 0,
+              "to": 255,
+              "name": "Blue/Yellow 0-100%",
+              "type": "linear"
+            }
+          ]
+        },
+        {
+          "offset": 20,
+          "name": "Blue/Yellow Fine",
+          "gdtfAttribute": "ColorAdd_B",
+          "resolution": "fine",
+          "ranges": []
+        },
+        {
+          "offset": 21,
+          "name": "Lime",
+          "gdtfAttribute": "ColorAdd_GY",
+          "resolution": "16bit",
+          "ranges": [
+            {
+              "from": 0,
+              "to": 255,
+              "name": "Lime 0-100%",
+              "type": "linear"
+            }
+          ]
+        },
+        {
+          "offset": 22,
+          "name": "Lime Fine",
+          "gdtfAttribute": "ColorAdd_GY",
+          "resolution": "fine",
+          "ranges": []
+        },
+        {
+          "offset": 23,
+          "name": "Green Correction",
+          "gdtfAttribute": "Tint",
+          "resolution": "8bit",
+          "ranges": [
+            {
+              "from": 0,
+              "to": 0,
+              "name": "Uncorrected white",
+              "type": "discrete"
+            },
+            {
+              "from": 1,
+              "to": 127,
+              "name": "Minus green",
+              "type": "linear"
+            },
+            {
+              "from": 128,
+              "to": 128,
+              "name": "Uncorrected white",
+              "type": "discrete"
+            },
+            {
+              "from": 129,
+              "to": 255,
+              "name": "Plus green",
+              "type": "linear"
+            }
+          ]
+        },
+        {
+          "offset": 24,
+          "name": "LED Frequency Selection",
+          "gdtfAttribute": "LEDFrequency",
+          "resolution": "8bit",
+          "ranges": [
+            {
+              "from": 0,
+              "to": 4,
+              "name": "PWM from Display menu",
+              "type": "discrete"
+            },
+            {
+              "from": 5,
+              "to": 9,
+              "name": "300 Hz",
+              "type": "discrete"
+            },
+            {
+              "from": 10,
+              "to": 14,
+              "name": "600 Hz",
+              "type": "discrete"
+            },
+            {
+              "from": 15,
+              "to": 19,
+              "name": "1200 Hz",
+              "type": "discrete"
+            },
+            {
+              "from": 20,
+              "to": 24,
+              "name": "2400 Hz",
+              "type": "discrete"
+            },
+            {
+              "from": 25,
+              "to": 29,
+              "name": "High",
+              "type": "discrete"
+            },
+            {
+              "from": 30,
+              "to": 255,
+              "name": "Reserved",
+              "type": "discrete"
+            }
+          ]
+        },
+        {
+          "offset": 25,
+          "name": "LED Frequency Fine",
+          "gdtfAttribute": "LEDFrequencyAdjust",
+          "resolution": "8bit",
+          "ranges": [
+            {
+              "from": 0,
+              "to": 1,
+              "name": "Selected LED Frequency",
+              "type": "discrete"
+            },
+            {
+              "from": 2,
+              "to": 127,
+              "name": "Fine adjust -126 to -1",
+              "type": "linear"
+            },
+            {
+              "from": 128,
+              "to": 128,
+              "name": "Selected LED Frequency",
+              "type": "discrete"
+            },
+            {
+              "from": 129,
+              "to": 255,
+              "name": "Fine adjust +1 to +126",
+              "type": "linear"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Mode 3 - ScreenPix (32CH)",
+      "channels": [
+        {
+          "offset": 1,
+          "name": "Pan",
+          "gdtfAttribute": "Pan",
+          "resolution": "16bit",
+          "ranges": [
+            {
+              "from": 0,
+              "to": 255,
+              "name": "Pan 0-450°",
+              "type": "linear"
+            }
+          ]
+        },
+        {
+          "offset": 2,
+          "name": "Pan Fine",
+          "gdtfAttribute": "Pan",
+          "resolution": "fine",
+          "ranges": []
+        },
+        {
+          "offset": 3,
+          "name": "Tilt",
+          "gdtfAttribute": "Tilt",
+          "resolution": "16bit",
+          "ranges": [
+            {
+              "from": 0,
+              "to": 255,
+              "name": "Tilt 0-228°",
+              "type": "linear"
+            }
+          ]
+        },
+        {
+          "offset": 4,
+          "name": "Tilt Fine",
+          "gdtfAttribute": "Tilt",
+          "resolution": "fine",
+          "ranges": []
+        },
+        {
+          "offset": 5,
+          "name": "Pan/Tilt Speed",
+          "gdtfAttribute": "PositionMSpeed",
+          "resolution": "8bit",
+          "ranges": [
+            {
+              "from": 0,
+              "to": 0,
+              "name": "Standard mode",
+              "type": "discrete"
+            },
+            {
+              "from": 1,
+              "to": 1,
+              "name": "Max. Speed Mode",
+              "type": "discrete"
+            },
+            {
+              "from": 2,
+              "to": 255,
+              "name": "Speed max to min",
+              "type": "linear"
+            }
+          ]
+        },
+        {
+          "offset": 6,
+          "name": "Power/Special Functions",
+          "gdtfAttribute": "Control1",
+          "resolution": "8bit",
+          "ranges": [
+            {
+              "from": 0,
+              "to": 9,
+              "name": "Reserved",
+              "type": "discrete"
+            },
+            {
+              "from": 10,
+              "to": 14,
+              "name": "DMX input: Wired DMX",
+              "type": "discrete"
+            },
+            {
+              "from": 15,
+              "to": 19,
+              "name": "DMX input: Wireless DMX",
+              "type": "discrete"
+            },
+            {
+              "from": 20,
+              "to": 24,
+              "name": "Graphic display: On",
+              "type": "discrete"
+            },
+            {
+              "from": 25,
+              "to": 29,
+              "name": "Graphic display: Off",
+              "type": "discrete"
+            },
+            {
+              "from": 30,
+              "to": 34,
+              "name": "Colour mixing mode: RGBL",
+              "type": "discrete"
+            },
+            {
+              "from": 35,
+              "to": 39,
+              "name": "Colour mixing mode: CMY",
+              "type": "discrete"
+            },
+            {
+              "from": 40,
+              "to": 44,
+              "name": "Pan/Tilt mode: Speed",
+              "type": "discrete"
+            },
+            {
+              "from": 45,
+              "to": 49,
+              "name": "Pan/Tilt mode: Time",
+              "type": "discrete"
+            },
+            {
+              "from": 50,
+              "to": 54,
+              "name": "Blackout while pan/tilt moving",
+              "type": "discrete"
+            },
+            {
+              "from": 55,
+              "to": 59,
+              "name": "Disabled blackout while pan/tilt moving",
+              "type": "discrete"
+            },
+            {
+              "from": 60,
+              "to": 64,
+              "name": "Dimmer curve: Square law",
+              "type": "discrete"
+            },
+            {
+              "from": 65,
+              "to": 69,
+              "name": "Dimmer curve: Linear",
+              "type": "discrete"
+            },
+            {
+              "from": 70,
+              "to": 74,
+              "name": "Fans mode: Auto",
+              "type": "discrete"
+            },
+            {
+              "from": 75,
+              "to": 79,
+              "name": "Fans mode: High",
+              "type": "discrete"
+            },
+            {
+              "from": 80,
+              "to": 84,
+              "name": "White point: On",
+              "type": "discrete"
+            },
+            {
+              "from": 85,
+              "to": 89,
+              "name": "White point: Off",
+              "type": "discrete"
+            },
+            {
+              "from": 90,
+              "to": 93,
+              "name": "Reserved",
+              "type": "discrete"
+            },
+            {
+              "from": 94,
+              "to": 95,
+              "name": "ScreenPix: On",
+              "type": "discrete"
+            },
+            {
+              "from": 96,
+              "to": 97,
+              "name": "ScreenPix: Off",
+              "type": "discrete"
+            },
+            {
+              "from": 98,
+              "to": 99,
+              "name": "ScreenPix synchronization: On",
+              "type": "discrete"
+            },
+            {
+              "from": 100,
+              "to": 101,
+              "name": "ScreenPix synchronization: Off",
+              "type": "discrete"
+            },
+            {
+              "from": 102,
+              "to": 103,
+              "name": "High light output mode",
+              "type": "discrete"
+            },
+            {
+              "from": 104,
+              "to": 105,
+              "name": "CRI light output mode",
+              "type": "discrete"
+            },
+            {
+              "from": 106,
+              "to": 125,
+              "name": "Reserved",
+              "type": "discrete"
+            },
+            {
+              "from": 126,
+              "to": 127,
+              "name": "Parking position: On",
+              "type": "discrete"
+            },
+            {
+              "from": 128,
+              "to": 129,
+              "name": "Parking position: Off",
+              "type": "discrete"
+            },
+            {
+              "from": 130,
+              "to": 139,
+              "name": "Fixture reset (except pan/tilt)",
+              "type": "discrete"
+            },
+            {
+              "from": 140,
+              "to": 149,
+              "name": "Pan/Tilt reset",
+              "type": "discrete"
+            },
+            {
+              "from": 150,
+              "to": 159,
+              "name": "Zoom reset",
+              "type": "discrete"
+            },
+            {
+              "from": 160,
+              "to": 169,
+              "name": "Total fixture reset",
+              "type": "discrete"
+            },
+            {
+              "from": 170,
+              "to": 171,
+              "name": "Tungsten effect (750W) On",
+              "type": "discrete"
+            },
+            {
+              "from": 172,
+              "to": 173,
+              "name": "Tungsten effect (1000W) On",
+              "type": "discrete"
+            },
+            {
+              "from": 174,
+              "to": 175,
+              "name": "Tungsten effect (1200W) On",
+              "type": "discrete"
+            },
+            {
+              "from": 176,
+              "to": 177,
+              "name": "Tungsten effect (2000W) On",
+              "type": "discrete"
+            },
+            {
+              "from": 178,
+              "to": 179,
+              "name": "Tungsten effect (2500W) On",
+              "type": "discrete"
+            },
+            {
+              "from": 180,
+              "to": 181,
+              "name": "Tungsten effect Off",
+              "type": "discrete"
+            },
+            {
+              "from": 182,
+              "to": 182,
+              "name": "Green/Blue correction calibration",
+              "type": "discrete"
+            },
+            {
+              "from": 183,
+              "to": 196,
+              "name": "G/B correction presets",
+              "type": "discrete"
+            },
+            {
+              "from": 197,
+              "to": 197,
+              "name": "Save Green/Blue correction",
+              "type": "discrete"
+            },
+            {
+              "from": 198,
+              "to": 237,
+              "name": "Reserved",
+              "type": "discrete"
+            },
+            {
+              "from": 238,
+              "to": 239,
+              "name": "RoboSpot enabled",
+              "type": "discrete"
+            },
+            {
+              "from": 240,
+              "to": 241,
+              "name": "RoboSpot disabled - except handle faders and pan/tilt",
+              "type": "discrete"
+            },
+            {
+              "from": 242,
+              "to": 243,
+              "name": "RoboSpot fully disabled",
+              "type": "discrete"
+            },
+            {
+              "from": 244,
+              "to": 244,
+              "name": "Disabled Quiet mode",
+              "type": "discrete"
+            },
+            {
+              "from": 245,
+              "to": 255,
+              "name": "Quiet mode - fan noise control",
+              "type": "linear"
+            }
+          ]
+        },
+        {
+          "offset": 7,
+          "name": "Virtual Colour Wheel",
+          "gdtfAttribute": "Color1",
+          "resolution": "8bit",
+          "ranges": [
+            {
+              "from": 0,
+              "to": 0,
+              "name": "No function",
+              "type": "discrete"
+            },
+            {
+              "from": 1,
+              "to": 2,
+              "name": "Filter 4 (Medium Bastard Amber)",
+              "type": "discrete"
+            },
+            {
+              "from": 3,
+              "to": 4,
+              "name": "Filter 25 (Sunset Red)",
+              "type": "discrete"
+            },
+            {
+              "from": 5,
+              "to": 6,
+              "name": "Filter 19 (Fire)",
+              "type": "discrete"
+            },
+            {
+              "from": 7,
+              "to": 8,
+              "name": "Filter 26 (Bright Red)",
+              "type": "discrete"
+            },
+            {
+              "from": 9,
+              "to": 10,
+              "name": "Filter 58 (Lavender)",
+              "type": "discrete"
+            },
+            {
+              "from": 11,
+              "to": 12,
+              "name": "Filter 68 (Sky Blue)",
+              "type": "discrete"
+            },
+            {
+              "from": 13,
+              "to": 14,
+              "name": "Filter 36 (Medium Pink)",
+              "type": "discrete"
+            },
+            {
+              "from": 15,
+              "to": 16,
+              "name": "Filter 89 (Moss Green)",
+              "type": "discrete"
+            },
+            {
+              "from": 17,
+              "to": 18,
+              "name": "Filter 88 (Lime Green)",
+              "type": "discrete"
+            },
+            {
+              "from": 19,
+              "to": 20,
+              "name": "Filter 90 (Dark Yellow Green)",
+              "type": "discrete"
+            },
+            {
+              "from": 21,
+              "to": 22,
+              "name": "Filter 49 (Medium Purple)",
+              "type": "discrete"
+            },
+            {
+              "from": 23,
+              "to": 24,
+              "name": "Filter 52 (Light Lavender)",
+              "type": "discrete"
+            },
+            {
+              "from": 25,
+              "to": 26,
+              "name": "Filter 102 (Light Amber)",
+              "type": "discrete"
+            },
+            {
+              "from": 27,
+              "to": 28,
+              "name": "Filter 103 (Straw)",
+              "type": "discrete"
+            },
+            {
+              "from": 29,
+              "to": 30,
+              "name": "Filter 140 (Summer Blue)",
+              "type": "discrete"
+            },
+            {
+              "from": 31,
+              "to": 32,
+              "name": "Filter 124 (Dark Green)",
+              "type": "discrete"
+            },
+            {
+              "from": 33,
+              "to": 34,
+              "name": "Filter 106 (Primary Red)",
+              "type": "discrete"
+            },
+            {
+              "from": 35,
+              "to": 36,
+              "name": "Filter 111 (Dark Pink)",
+              "type": "discrete"
+            },
+            {
+              "from": 37,
+              "to": 38,
+              "name": "Filter 115 (Peacock Blue)",
+              "type": "discrete"
+            },
+            {
+              "from": 39,
+              "to": 40,
+              "name": "Filter 126 (Mauve)",
+              "type": "discrete"
+            },
+            {
+              "from": 41,
+              "to": 42,
+              "name": "Filter 117 (Steel Blue)",
+              "type": "discrete"
+            },
+            {
+              "from": 43,
+              "to": 44,
+              "name": "Filter 118 (Light Blue)",
+              "type": "discrete"
+            },
+            {
+              "from": 45,
+              "to": 46,
+              "name": "Filter 122 (Fern Green)",
+              "type": "discrete"
+            },
+            {
+              "from": 47,
+              "to": 48,
+              "name": "Filter 182 (Light Red)",
+              "type": "discrete"
+            },
+            {
+              "from": 49,
+              "to": 50,
+              "name": "Filter 121 (Filter Green)",
+              "type": "discrete"
+            },
+            {
+              "from": 51,
+              "to": 52,
+              "name": "Filter 128 (Bright Pink)",
+              "type": "discrete"
+            },
+            {
+              "from": 53,
+              "to": 54,
+              "name": "Filter 131 (Marine Blue)",
+              "type": "discrete"
+            },
+            {
+              "from": 55,
+              "to": 56,
+              "name": "Filter 132 (Medium Blue)",
+              "type": "discrete"
+            },
+            {
+              "from": 57,
+              "to": 58,
+              "name": "Filter 134 (Golden Amber)",
+              "type": "discrete"
+            },
+            {
+              "from": 59,
+              "to": 60,
+              "name": "Filter 135 (Deep Golden Amber)",
+              "type": "discrete"
+            },
+            {
+              "from": 61,
+              "to": 62,
+              "name": "Filter 136 (Pale Lavender)",
+              "type": "discrete"
+            },
+            {
+              "from": 63,
+              "to": 64,
+              "name": "Filter 137 (Special Lavender)",
+              "type": "discrete"
+            },
+            {
+              "from": 65,
+              "to": 66,
+              "name": "Filter 138 (Pale Green)",
+              "type": "discrete"
+            },
+            {
+              "from": 67,
+              "to": 68,
+              "name": "Filter 798 (Chrysalis Pink)",
+              "type": "discrete"
+            },
+            {
+              "from": 69,
+              "to": 70,
+              "name": "Filter 141 (Bright Blue)",
+              "type": "discrete"
+            },
+            {
+              "from": 71,
+              "to": 72,
+              "name": "Filter 147 (Apricot)",
+              "type": "discrete"
+            },
+            {
+              "from": 73,
+              "to": 74,
+              "name": "Filter 148 (Bright Rose)",
+              "type": "discrete"
+            },
+            {
+              "from": 75,
+              "to": 76,
+              "name": "Filter 152 (Pale Gold)",
+              "type": "discrete"
+            },
+            {
+              "from": 77,
+              "to": 78,
+              "name": "Filter 154 (Pale Rose)",
+              "type": "discrete"
+            },
+            {
+              "from": 79,
+              "to": 80,
+              "name": "Filter 157 (Pink)",
+              "type": "discrete"
+            },
+            {
+              "from": 81,
+              "to": 82,
+              "name": "Filter 143 (Pale Navy Blue)",
+              "type": "discrete"
+            },
+            {
+              "from": 83,
+              "to": 84,
+              "name": "Filter 162 (Bastard Amber)",
+              "type": "discrete"
+            },
+            {
+              "from": 85,
+              "to": 86,
+              "name": "Filter 164 (Flame Red)",
+              "type": "discrete"
+            },
+            {
+              "from": 87,
+              "to": 88,
+              "name": "Filter 165 (Daylight Blue)",
+              "type": "discrete"
+            },
+            {
+              "from": 89,
+              "to": 90,
+              "name": "Filter 169 (Lilac Tint)",
+              "type": "discrete"
+            },
+            {
+              "from": 91,
+              "to": 92,
+              "name": "Filter 170 (Deep Lavender)",
+              "type": "discrete"
+            },
+            {
+              "from": 93,
+              "to": 94,
+              "name": "Filter 172 (Lagoon Blue)",
+              "type": "discrete"
+            },
+            {
+              "from": 95,
+              "to": 96,
+              "name": "Filter 194 (Surprise Pink)",
+              "type": "discrete"
+            },
+            {
+              "from": 97,
+              "to": 98,
+              "name": "Filter 180 (Dark Lavender)",
+              "type": "discrete"
+            },
+            {
+              "from": 99,
+              "to": 100,
+              "name": "Filter 181 (Congo Blue)",
+              "type": "discrete"
+            },
+            {
+              "from": 101,
+              "to": 102,
+              "name": "Filter 197 (Alice Blue)",
+              "type": "discrete"
+            },
+            {
+              "from": 103,
+              "to": 104,
+              "name": "Filter 201 (Full C.T. Blue)",
+              "type": "discrete"
+            },
+            {
+              "from": 105,
+              "to": 106,
+              "name": "Filter 202 (Half C.T. Blue)",
+              "type": "discrete"
+            },
+            {
+              "from": 107,
+              "to": 108,
+              "name": "Filter 203 (Quarter C.T. Blue)",
+              "type": "discrete"
+            },
+            {
+              "from": 109,
+              "to": 110,
+              "name": "Filter 204 (Full C.T. Orange)",
+              "type": "discrete"
+            },
+            {
+              "from": 111,
+              "to": 112,
+              "name": "Filter 219 (Fluorescent Green)",
+              "type": "discrete"
+            },
+            {
+              "from": 113,
+              "to": 114,
+              "name": "Filter 206 (Quarter C.T. Orange)",
+              "type": "discrete"
+            },
+            {
+              "from": 115,
+              "to": 116,
+              "name": "Filter 247 (Filter Minus Green)",
+              "type": "discrete"
+            },
+            {
+              "from": 117,
+              "to": 118,
+              "name": "Filter 248 (Half Minus Green)",
+              "type": "discrete"
+            },
+            {
+              "from": 119,
+              "to": 120,
+              "name": "Filter 281 (Three Quarter C.T. Blue)",
+              "type": "discrete"
+            },
+            {
+              "from": 121,
+              "to": 122,
+              "name": "Filter 285 (Three Quarter C.T. Orange)",
+              "type": "discrete"
+            },
+            {
+              "from": 123,
+              "to": 124,
+              "name": "Filter 352 (Glacier Blue)",
+              "type": "discrete"
+            },
+            {
+              "from": 125,
+              "to": 126,
+              "name": "Filter 353 (Lighter Blue)",
+              "type": "discrete"
+            },
+            {
+              "from": 127,
+              "to": 128,
+              "name": "Filter 507 (Madge)",
+              "type": "discrete"
+            },
+            {
+              "from": 129,
+              "to": 130,
+              "name": "Filter 778 (Millennium Gold)",
+              "type": "discrete"
+            },
+            {
+              "from": 131,
+              "to": 132,
+              "name": "Filter 793 (Vanity Fair)",
+              "type": "discrete"
+            },
+            {
+              "from": 133,
+              "to": 235,
+              "name": "Raw DMX",
+              "type": "linear"
+            },
+            {
+              "from": 236,
+              "to": 245,
+              "name": "Rainbow (with fade time)",
+              "type": "linear"
+            },
+            {
+              "from": 246,
+              "to": 255,
+              "name": "Rainbow (without fade time)",
+              "type": "linear"
+            }
+          ]
+        },
+        {
+          "offset": 8,
+          "name": "CTC",
+          "gdtfAttribute": "CTC",
+          "resolution": "8bit",
+          "ranges": [
+            {
+              "from": 0,
+              "to": 0,
+              "name": "10000K",
+              "type": "discrete"
+            },
+            {
+              "from": 1,
+              "to": 39,
+              "name": "9950K-8050K",
+              "type": "linear"
+            },
+            {
+              "from": 40,
+              "to": 40,
+              "name": "8000K",
+              "type": "discrete"
+            },
+            {
+              "from": 41,
+              "to": 99,
+              "name": "7960K-5640K",
+              "type": "linear"
+            },
+            {
+              "from": 100,
+              "to": 100,
+              "name": "5600K",
+              "type": "discrete"
+            },
+            {
+              "from": 101,
+              "to": 149,
+              "name": "5572K-4228K",
+              "type": "linear"
+            },
+            {
+              "from": 150,
+              "to": 150,
+              "name": "4200K",
+              "type": "discrete"
+            },
+            {
+              "from": 151,
+              "to": 189,
+              "name": "4175K-3225K",
+              "type": "linear"
+            },
+            {
+              "from": 190,
+              "to": 190,
+              "name": "3200K",
+              "type": "discrete"
+            },
+            {
+              "from": 191,
+              "to": 209,
+              "name": "3175K-2725K",
+              "type": "linear"
+            },
+            {
+              "from": 210,
+              "to": 210,
+              "name": "2700K",
+              "type": "discrete"
+            },
+            {
+              "from": 211,
+              "to": 254,
+              "name": "2680K-1820K",
+              "type": "linear"
+            },
+            {
+              "from": 255,
+              "to": 255,
+              "name": "1800K",
+              "type": "discrete"
+            }
+          ]
+        },
+        {
+          "offset": 9,
+          "name": "Colour Mix Control",
+          "gdtfAttribute": "ColorMixMode",
+          "resolution": "8bit",
+          "ranges": [
+            {
+              "from": 0,
+              "to": 9,
+              "name": "Virtual priority over Colour Mix",
+              "type": "discrete"
+            },
+            {
+              "from": 10,
+              "to": 19,
+              "name": "Maximum mode",
+              "type": "discrete"
+            },
+            {
+              "from": 20,
+              "to": 29,
+              "name": "Minimum mode",
+              "type": "discrete"
+            },
+            {
+              "from": 30,
+              "to": 39,
+              "name": "Multiply mode",
+              "type": "discrete"
+            },
+            {
+              "from": 40,
+              "to": 49,
+              "name": "Addition mode",
+              "type": "discrete"
+            },
+            {
+              "from": 50,
+              "to": 59,
+              "name": "Subtraction mode",
+              "type": "discrete"
+            },
+            {
+              "from": 60,
+              "to": 69,
+              "name": "Inverted Subtraction mode",
+              "type": "discrete"
+            },
+            {
+              "from": 70,
+              "to": 79,
+              "name": "White Point Off",
+              "type": "discrete"
+            },
+            {
+              "from": 80,
+              "to": 128,
+              "name": "Reserved",
+              "type": "discrete"
+            },
+            {
+              "from": 129,
+              "to": 129,
+              "name": "Virtual colours",
+              "type": "discrete"
+            },
+            {
+              "from": 130,
+              "to": 254,
+              "name": "Crossfade Virtual/Colour mix",
+              "type": "linear"
+            },
+            {
+              "from": 255,
+              "to": 255,
+              "name": "Colour channels priority",
+              "type": "discrete"
+            }
+          ]
+        },
+        {
+          "offset": 10,
+          "name": "Zoom",
+          "gdtfAttribute": "Zoom",
+          "resolution": "16bit",
+          "ranges": [
+            {
+              "from": 0,
+              "to": 255,
+              "name": "Zoom max to min angle",
+              "type": "linear"
+            }
+          ]
+        },
+        {
+          "offset": 11,
+          "name": "Zoom Fine",
+          "gdtfAttribute": "Zoom",
+          "resolution": "fine",
+          "ranges": []
+        },
+        {
+          "offset": 12,
+          "name": "Shutter/Strobe",
+          "gdtfAttribute": "Shutter1",
+          "resolution": "8bit",
+          "ranges": [
+            {
+              "from": 0,
+              "to": 31,
+              "name": "Closed",
+              "type": "discrete"
+            },
+            {
+              "from": 32,
+              "to": 63,
+              "name": "Open",
+              "type": "discrete"
+            },
+            {
+              "from": 64,
+              "to": 95,
+              "name": "Strobe",
+              "type": "speed"
+            },
+            {
+              "from": 96,
+              "to": 127,
+              "name": "Open",
+              "type": "discrete"
+            },
+            {
+              "from": 128,
+              "to": 143,
+              "name": "Pulse Open",
+              "type": "speed"
+            },
+            {
+              "from": 144,
+              "to": 159,
+              "name": "Pulse Close",
+              "type": "speed"
+            },
+            {
+              "from": 160,
+              "to": 191,
+              "name": "Open",
+              "type": "discrete"
+            },
+            {
+              "from": 192,
+              "to": 223,
+              "name": "Random Strobe",
+              "type": "speed"
+            },
+            {
+              "from": 224,
+              "to": 255,
+              "name": "Open",
+              "type": "discrete"
+            }
+          ]
+        },
+        {
+          "offset": 13,
+          "name": "Dimmer",
+          "gdtfAttribute": "Dimmer",
+          "resolution": "16bit",
+          "ranges": [
+            {
+              "from": 0,
+              "to": 255,
+              "name": "Dimmer 0-100%",
+              "type": "linear"
+            }
+          ]
+        },
+        {
+          "offset": 14,
+          "name": "Dimmer Fine",
+          "gdtfAttribute": "Dimmer",
+          "resolution": "fine",
+          "ranges": []
+        },
+        {
+          "offset": 15,
+          "name": "Red/Cyan",
+          "gdtfAttribute": "ColorAdd_R",
+          "resolution": "16bit",
+          "ranges": [
+            {
+              "from": 0,
+              "to": 255,
+              "name": "Red/Cyan 0-100%",
+              "type": "linear"
+            }
+          ]
+        },
+        {
+          "offset": 16,
+          "name": "Red/Cyan Fine",
+          "gdtfAttribute": "ColorAdd_R",
+          "resolution": "fine",
+          "ranges": []
+        },
+        {
+          "offset": 17,
+          "name": "Green/Magenta",
+          "gdtfAttribute": "ColorAdd_G",
+          "resolution": "16bit",
+          "ranges": [
+            {
+              "from": 0,
+              "to": 255,
+              "name": "Green/Magenta 0-100%",
+              "type": "linear"
+            }
+          ]
+        },
+        {
+          "offset": 18,
+          "name": "Green/Magenta Fine",
+          "gdtfAttribute": "ColorAdd_G",
+          "resolution": "fine",
+          "ranges": []
+        },
+        {
+          "offset": 19,
+          "name": "Blue/Yellow",
+          "gdtfAttribute": "ColorAdd_B",
+          "resolution": "16bit",
+          "ranges": [
+            {
+              "from": 0,
+              "to": 255,
+              "name": "Blue/Yellow 0-100%",
+              "type": "linear"
+            }
+          ]
+        },
+        {
+          "offset": 20,
+          "name": "Blue/Yellow Fine",
+          "gdtfAttribute": "ColorAdd_B",
+          "resolution": "fine",
+          "ranges": []
+        },
+        {
+          "offset": 21,
+          "name": "Lime",
+          "gdtfAttribute": "ColorAdd_GY",
+          "resolution": "16bit",
+          "ranges": [
+            {
+              "from": 0,
+              "to": 255,
+              "name": "Lime 0-100%",
+              "type": "linear"
+            }
+          ]
+        },
+        {
+          "offset": 22,
+          "name": "Lime Fine",
+          "gdtfAttribute": "ColorAdd_GY",
+          "resolution": "fine",
+          "ranges": []
+        },
+        {
+          "offset": 23,
+          "name": "Green Correction",
+          "gdtfAttribute": "Tint",
+          "resolution": "8bit",
+          "ranges": [
+            {
+              "from": 0,
+              "to": 0,
+              "name": "Uncorrected white",
+              "type": "discrete"
+            },
+            {
+              "from": 1,
+              "to": 127,
+              "name": "Minus green",
+              "type": "linear"
+            },
+            {
+              "from": 128,
+              "to": 128,
+              "name": "Uncorrected white",
+              "type": "discrete"
+            },
+            {
+              "from": 129,
+              "to": 255,
+              "name": "Plus green",
+              "type": "linear"
+            }
+          ]
+        },
+        {
+          "offset": 24,
+          "name": "LED Frequency Selection",
+          "gdtfAttribute": "LEDFrequency",
+          "resolution": "8bit",
+          "ranges": [
+            {
+              "from": 0,
+              "to": 4,
+              "name": "PWM from Display menu",
+              "type": "discrete"
+            },
+            {
+              "from": 5,
+              "to": 9,
+              "name": "300 Hz",
+              "type": "discrete"
+            },
+            {
+              "from": 10,
+              "to": 14,
+              "name": "600 Hz",
+              "type": "discrete"
+            },
+            {
+              "from": 15,
+              "to": 19,
+              "name": "1200 Hz",
+              "type": "discrete"
+            },
+            {
+              "from": 20,
+              "to": 24,
+              "name": "2400 Hz",
+              "type": "discrete"
+            },
+            {
+              "from": 25,
+              "to": 29,
+              "name": "High",
+              "type": "discrete"
+            },
+            {
+              "from": 30,
+              "to": 255,
+              "name": "Reserved",
+              "type": "discrete"
+            }
+          ]
+        },
+        {
+          "offset": 25,
+          "name": "LED Frequency Fine",
+          "gdtfAttribute": "LEDFrequencyAdjust",
+          "resolution": "8bit",
+          "ranges": [
+            {
+              "from": 0,
+              "to": 1,
+              "name": "Selected LED Frequency",
+              "type": "discrete"
+            },
+            {
+              "from": 2,
+              "to": 127,
+              "name": "Fine adjust -126 to -1",
+              "type": "linear"
+            },
+            {
+              "from": 128,
+              "to": 128,
+              "name": "Selected LED Frequency",
+              "type": "discrete"
+            },
+            {
+              "from": 129,
+              "to": 255,
+              "name": "Fine adjust +1 to +126",
+              "type": "linear"
+            }
+          ]
+        },
+        {
+          "offset": 26,
+          "name": "ScreenPix Red",
+          "gdtfAttribute": "ColorAdd_R",
+          "resolution": "8bit",
+          "geometryGroup": "aux",
+          "ranges": [
+            {
+              "from": 0,
+              "to": 255,
+              "name": "ScreenPix Red 0-100%",
+              "type": "linear"
+            }
+          ]
+        },
+        {
+          "offset": 27,
+          "name": "ScreenPix Green",
+          "gdtfAttribute": "ColorAdd_G",
+          "resolution": "8bit",
+          "geometryGroup": "aux",
+          "ranges": [
+            {
+              "from": 0,
+              "to": 255,
+              "name": "ScreenPix Green 0-100%",
+              "type": "linear"
+            }
+          ]
+        },
+        {
+          "offset": 28,
+          "name": "ScreenPix Blue",
+          "gdtfAttribute": "ColorAdd_B",
+          "resolution": "8bit",
+          "geometryGroup": "aux",
+          "ranges": [
+            {
+              "from": 0,
+              "to": 255,
+              "name": "ScreenPix Blue 0-100%",
+              "type": "linear"
+            }
+          ]
+        },
+        {
+          "offset": 29,
+          "name": "ScreenPix Effect Selection",
+          "gdtfAttribute": "Effects1",
+          "resolution": "8bit",
+          "geometryGroup": "aux",
+          "ranges": [
+            {
+              "from": 0,
+              "to": 0,
+              "name": "No effect",
+              "type": "discrete"
+            },
+            {
+              "from": 1,
+              "to": 1,
+              "name": "Effect 1",
+              "type": "discrete"
+            },
+            {
+              "from": 2,
+              "to": 2,
+              "name": "Effect 2",
+              "type": "discrete"
+            },
+            {
+              "from": 3,
+              "to": 3,
+              "name": "Effect 3",
+              "type": "discrete"
+            },
+            {
+              "from": 4,
+              "to": 4,
+              "name": "Effect 4",
+              "type": "discrete"
+            },
+            {
+              "from": 5,
+              "to": 5,
+              "name": "Effect 5",
+              "type": "discrete"
+            },
+            {
+              "from": 6,
+              "to": 6,
+              "name": "Reserved",
+              "type": "discrete"
+            },
+            {
+              "from": 7,
+              "to": 7,
+              "name": "Effect 7",
+              "type": "discrete"
+            },
+            {
+              "from": 8,
+              "to": 8,
+              "name": "Effect 8",
+              "type": "discrete"
+            },
+            {
+              "from": 9,
+              "to": 9,
+              "name": "Reserved",
+              "type": "discrete"
+            },
+            {
+              "from": 10,
+              "to": 10,
+              "name": "Effect 10",
+              "type": "discrete"
+            },
+            {
+              "from": 11,
+              "to": 11,
+              "name": "Reserved",
+              "type": "discrete"
+            },
+            {
+              "from": 12,
+              "to": 12,
+              "name": "Effect 12",
+              "type": "discrete"
+            },
+            {
+              "from": 13,
+              "to": 13,
+              "name": "Reserved",
+              "type": "discrete"
+            },
+            {
+              "from": 14,
+              "to": 14,
+              "name": "Effect 14",
+              "type": "discrete"
+            },
+            {
+              "from": 15,
+              "to": 15,
+              "name": "Effect 15",
+              "type": "discrete"
+            },
+            {
+              "from": 16,
+              "to": 16,
+              "name": "Effect 16",
+              "type": "discrete"
+            },
+            {
+              "from": 17,
+              "to": 17,
+              "name": "Effect 17",
+              "type": "discrete"
+            },
+            {
+              "from": 18,
+              "to": 18,
+              "name": "Reserved",
+              "type": "discrete"
+            },
+            {
+              "from": 19,
+              "to": 19,
+              "name": "Effect 19",
+              "type": "discrete"
+            },
+            {
+              "from": 20,
+              "to": 20,
+              "name": "Effect 20",
+              "type": "discrete"
+            },
+            {
+              "from": 21,
+              "to": 21,
+              "name": "Effect 21",
+              "type": "discrete"
+            },
+            {
+              "from": 22,
+              "to": 22,
+              "name": "Effect 22",
+              "type": "discrete"
+            },
+            {
+              "from": 23,
+              "to": 23,
+              "name": "Effect 23",
+              "type": "discrete"
+            },
+            {
+              "from": 24,
+              "to": 24,
+              "name": "Colour effect 24",
+              "type": "discrete"
+            },
+            {
+              "from": 25,
+              "to": 25,
+              "name": "Colour effect 25",
+              "type": "discrete"
+            },
+            {
+              "from": 26,
+              "to": 26,
+              "name": "Colour effect 26",
+              "type": "discrete"
+            },
+            {
+              "from": 27,
+              "to": 27,
+              "name": "Colour effect 27",
+              "type": "discrete"
+            },
+            {
+              "from": 28,
+              "to": 28,
+              "name": "Reserved",
+              "type": "discrete"
+            },
+            {
+              "from": 29,
+              "to": 29,
+              "name": "Colour effect 29",
+              "type": "discrete"
+            },
+            {
+              "from": 30,
+              "to": 30,
+              "name": "Colour effect 30",
+              "type": "discrete"
+            },
+            {
+              "from": 31,
+              "to": 31,
+              "name": "Colour effect 31",
+              "type": "discrete"
+            },
+            {
+              "from": 32,
+              "to": 32,
+              "name": "Reserved",
+              "type": "discrete"
+            },
+            {
+              "from": 33,
+              "to": 33,
+              "name": "Colour effect 33",
+              "type": "discrete"
+            },
+            {
+              "from": 34,
+              "to": 34,
+              "name": "Colour effect 34",
+              "type": "discrete"
+            },
+            {
+              "from": 35,
+              "to": 35,
+              "name": "Colour effect 35",
+              "type": "discrete"
+            },
+            {
+              "from": 36,
+              "to": 36,
+              "name": "Colour effect 36",
+              "type": "discrete"
+            },
+            {
+              "from": 37,
+              "to": 38,
+              "name": "Reserved",
+              "type": "discrete"
+            },
+            {
+              "from": 39,
+              "to": 39,
+              "name": "Colour effect 39",
+              "type": "discrete"
+            },
+            {
+              "from": 40,
+              "to": 40,
+              "name": "Colour effect 40",
+              "type": "discrete"
+            },
+            {
+              "from": 41,
+              "to": 41,
+              "name": "Colour effect 41",
+              "type": "discrete"
+            },
+            {
+              "from": 42,
+              "to": 42,
+              "name": "Colour effect 42",
+              "type": "discrete"
+            },
+            {
+              "from": 43,
+              "to": 43,
+              "name": "Colour effect 43",
+              "type": "discrete"
+            },
+            {
+              "from": 44,
+              "to": 44,
+              "name": "Colour effect 44",
+              "type": "discrete"
+            },
+            {
+              "from": 45,
+              "to": 45,
+              "name": "Colour effect 45",
+              "type": "discrete"
+            },
+            {
+              "from": 46,
+              "to": 46,
+              "name": "Colour effect 46",
+              "type": "discrete"
+            },
+            {
+              "from": 47,
+              "to": 47,
+              "name": "Colour effect 47",
+              "type": "discrete"
+            },
+            {
+              "from": 48,
+              "to": 48,
+              "name": "Colour effect 48",
+              "type": "discrete"
+            },
+            {
+              "from": 49,
+              "to": 49,
+              "name": "Colour effect 49",
+              "type": "discrete"
+            },
+            {
+              "from": 50,
+              "to": 50,
+              "name": "Colour effect 50",
+              "type": "discrete"
+            },
+            {
+              "from": 51,
+              "to": 51,
+              "name": "Colour effect 51",
+              "type": "discrete"
+            },
+            {
+              "from": 52,
+              "to": 52,
+              "name": "Colour effect 52",
+              "type": "discrete"
+            },
+            {
+              "from": 53,
+              "to": 53,
+              "name": "Colour effect 53",
+              "type": "discrete"
+            },
+            {
+              "from": 54,
+              "to": 54,
+              "name": "Colour effect 54",
+              "type": "discrete"
+            },
+            {
+              "from": 55,
+              "to": 55,
+              "name": "Colour effect 55",
+              "type": "discrete"
+            },
+            {
+              "from": 56,
+              "to": 56,
+              "name": "Colour effect 56",
+              "type": "discrete"
+            },
+            {
+              "from": 57,
+              "to": 255,
+              "name": "Reserved",
+              "type": "discrete"
+            }
+          ]
+        },
+        {
+          "offset": 30,
+          "name": "ScreenPix Effect Speed/Direction",
+          "gdtfAttribute": "Effects1Rate",
+          "resolution": "8bit",
+          "geometryGroup": "aux",
+          "ranges": [
+            {
+              "from": 0,
+              "to": 0,
+              "name": "No movement",
+              "type": "discrete"
+            },
+            {
+              "from": 1,
+              "to": 127,
+              "name": "Fast to slow, left to right",
+              "type": "linear"
+            },
+            {
+              "from": 128,
+              "to": 128,
+              "name": "Pause",
+              "type": "discrete"
+            },
+            {
+              "from": 129,
+              "to": 255,
+              "name": "Slow to fast, right to left",
+              "type": "linear"
+            }
+          ]
+        },
+        {
+          "offset": 31,
+          "name": "ScreenPix Effect Colour",
+          "gdtfAttribute": "Effects2",
+          "resolution": "8bit",
+          "geometryGroup": "aux",
+          "ranges": [
+            {
+              "from": 0,
+              "to": 0,
+              "name": "No colour (closed)",
+              "type": "discrete"
+            },
+            {
+              "from": 1,
+              "to": 14,
+              "name": "White",
+              "type": "discrete"
+            },
+            {
+              "from": 15,
+              "to": 15,
+              "name": "Blue",
+              "type": "discrete"
+            },
+            {
+              "from": 16,
+              "to": 54,
+              "name": "Cyan (Green up, Blue full)",
+              "type": "linear"
+            },
+            {
+              "from": 55,
+              "to": 55,
+              "name": "Light Blue",
+              "type": "discrete"
+            },
+            {
+              "from": 56,
+              "to": 94,
+              "name": "Green (Blue down)",
+              "type": "linear"
+            },
+            {
+              "from": 95,
+              "to": 95,
+              "name": "Green",
+              "type": "discrete"
+            },
+            {
+              "from": 96,
+              "to": 134,
+              "name": "Yellow (Red up, Green full)",
+              "type": "linear"
+            },
+            {
+              "from": 135,
+              "to": 135,
+              "name": "Yellow",
+              "type": "discrete"
+            },
+            {
+              "from": 136,
+              "to": 174,
+              "name": "Red (Green down, Red full)",
+              "type": "linear"
+            },
+            {
+              "from": 175,
+              "to": 175,
+              "name": "Red",
+              "type": "discrete"
+            },
+            {
+              "from": 176,
+              "to": 214,
+              "name": "Magenta (Blue up, Red full)",
+              "type": "linear"
+            },
+            {
+              "from": 215,
+              "to": 215,
+              "name": "Magenta",
+              "type": "discrete"
+            },
+            {
+              "from": 216,
+              "to": 254,
+              "name": "Blue (Red down, Blue full)",
+              "type": "linear"
+            },
+            {
+              "from": 255,
+              "to": 255,
+              "name": "Blue",
+              "type": "discrete"
+            }
+          ]
+        },
+        {
+          "offset": 32,
+          "name": "ScreenPix Dimmer/Strobe",
+          "gdtfAttribute": "Shutter2",
+          "resolution": "8bit",
+          "geometryGroup": "aux",
+          "ranges": [
+            {
+              "from": 0,
+              "to": 126,
+              "name": "Dimmer 0-99%",
+              "type": "linear"
+            },
+            {
+              "from": 127,
+              "to": 127,
+              "name": "Open",
+              "type": "discrete"
+            },
+            {
+              "from": 128,
+              "to": 159,
+              "name": "Strobe",
+              "type": "speed"
+            },
+            {
+              "from": 160,
+              "to": 170,
+              "name": "Open",
+              "type": "discrete"
+            },
+            {
+              "from": 171,
+              "to": 186,
+              "name": "Pulse Open",
+              "type": "speed"
+            },
+            {
+              "from": 187,
+              "to": 202,
+              "name": "Pulse Close",
+              "type": "speed"
+            },
+            {
+              "from": 203,
+              "to": 213,
+              "name": "Open",
+              "type": "discrete"
+            },
+            {
+              "from": 214,
+              "to": 245,
+              "name": "Random Strobe",
+              "type": "speed"
+            },
+            {
+              "from": 246,
+              "to": 255,
+              "name": "Open",
+              "type": "discrete"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+# API key — nooit committen
+config.txt
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+
+# Claude Code / skills
+.agents/
+.claude/
+skills-lock.json
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Gegenereerde test bestanden
+*.gdtf
